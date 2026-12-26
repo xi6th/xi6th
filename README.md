@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Douglas Ejiroghene Dominic: Software and Infrastructure Engineer, Engineering Lead. Focus: cloud security, identity and access control, applied ML. Now building Seto and Sysdeck." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" alt="Douglas Ejiroghene Dominic: Software and Infrastructure Engineer, Engineering Lead. Focus: cloud security, identity and access control, applied ML. Now building Seto and Sysdeck." width="100%">
 </picture>
 
 <p align="center">
