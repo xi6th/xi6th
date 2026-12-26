@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/greeting-dark.svg">
+  <img src="assets/greeting-light.svg" alt="Hello, I'm Ejiro. Hei, olen Ejiro. Hej, jag heter Ejiro. Hola, soy Ejiro." width="420">
+</picture>
+
 # Douglas Ejiroghene Dominic
 
 Software and infrastructure engineer in Abuja, Nigeria.
