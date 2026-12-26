@@ -50,10 +50,14 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
   </picture>
 </p>
 
-- 🔭 Currently building [Seto](https://github.com/xi6th/seto-lang) and [Sysdeck](https://github.com/xi6th/sysdeck)
-- 🌱 Exploring access control that adapts to risk without flipping back and forth
-- 👥 I facilitate Google Cloud Associate Engineer training with GDG Warri
-- 💬 Ask me about OAuth and OpenID Connect, Linux hardening or Docker
-- 📫 Reach me by [email](mailto:edominicdouglas@gmail.com)
+### What I work on
+
+- 🔐 Security and identity
+- ☁️ Cloud and infrastructure
+- 🐧 Linux tools
+- ⚙️ Programming languages
+- 🧠 Machine learning
+- 🏢 Business software
+- 🏥 Health tech
 
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
