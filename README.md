@@ -61,3 +61,5 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
 - 🏥 **Health tech:** [MediPulse.ai](https://github.com/xi6th/healthcare-ehr), a front-end prototype for health records
 
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
+
+📫 [Email me](mailto:edominicdouglas@gmail.com)
