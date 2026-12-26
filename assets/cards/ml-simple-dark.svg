@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Machine learning">
-<rect x="1" y="1" width="1198" height="188" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="48" y="66" font-size="34" font-weight="600" fill="#f0f6fc">Machine learning</text><text x="48" y="112" font-size="24" font-weight="400" fill="#aab4c0">Language models and reinforcement learning, built to run on a CPU.</text><text x="48" y="156" font-size="20" font-weight="400" fill="#2dd4bf">PyTorch · JAX</text></g>
-</svg>

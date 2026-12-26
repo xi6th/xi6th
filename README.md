@@ -21,19 +21,13 @@
 - **Final-year project:** weighted k-nearest neighbours for real-time file transfer classification in wireless networks.
 - **Cardiac arrest classification:** machine learning on clinical signal data (ongoing).
 
-## Featured work
+## Projects
 
-<a href="https://github.com/xi6th/sysdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sysdeck-simple-dark.svg"><img src="assets/cards/sysdeck-simple-light.svg" alt="Sysdeck: a Flutter desktop app to watch a Linux machine and manage Docker, with read-only security checks" width="100%"></picture></a>
-
-<a href="https://github.com/xi6th/ML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ml-simple-dark.svg"><img src="assets/cards/ml-simple-light.svg" alt="Machine learning: transformer from scratch, LoRA fine-tuning, GRPO, reinforcement learning and tool calling, on a CPU" width="100%"></picture></a>
-
-<p align="center">
-  <a href="https://github.com/xi6th/seto-lang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/seto-mini-dark.svg"><img src="assets/cards/seto-mini-light.svg" alt="Seto: a statically typed programming language written in Rust" width="32.5%"></picture></a>
-  <a href="https://github.com/xi6th/container-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/containers-mini-dark.svg"><img src="assets/cards/containers-mini-light.svg" alt="Container Monitor: GNOME extension to control Docker and Podman containers" width="32.5%"></picture></a>
-  <a href="https://github.com/xi6th/resource-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/resources-mini-dark.svg"><img src="assets/cards/resources-mini-light.svg" alt="Resource Monitor: GNOME extension for CPU, memory, network, disk and temperature" width="32.5%"></picture></a>
-</p>
-
-<p align="right"><a href="https://seto-docs-e56287.gitlab.io/">Read the Seto book →</a></p>
+- [Sysdeck](https://github.com/xi6th/sysdeck): Linux system monitor and Docker client with read-only security checks (Flutter)
+- [ML](https://github.com/xi6th/ML): language models and reinforcement learning, built to run on a CPU (PyTorch, JAX)
+- [Seto](https://github.com/xi6th/seto-lang): a language that compiles straight to x86-64, written in Rust ([book](https://seto-docs-e56287.gitlab.io/))
+- [Container Monitor](https://github.com/xi6th/container-monitor): Docker and Podman from the GNOME top bar
+- [Resource Monitor](https://github.com/xi6th/resource-monitor): CPU, memory, network and disk usage in the GNOME top bar
 
 ## Open source
 
