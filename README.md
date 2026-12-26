@@ -52,12 +52,12 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
 
 ### What I work on
 
-- 🔐 Security and identity
-- ☁️ Cloud and infrastructure
-- 🐧 Linux tools
-- ⚙️ Programming languages
-- 🧠 Machine learning
-- 🏢 Business software
-- 🏥 Health tech
+- 🔐 **Security and identity:** OpenID Connect provider with PKCE and key rotation, role-based access, Linux hardening
+- ☁️ **Cloud and infrastructure:** AWS, DigitalOcean, Docker, Terraform and Ansible
+- 🐧 **Linux tools:** [sysdeck](https://github.com/xi6th/sysdeck), [container-monitor](https://github.com/xi6th/container-monitor) and [resource-monitor](https://github.com/xi6th/resource-monitor)
+- ⚙️ **Programming languages:** [seto](https://github.com/xi6th/seto-lang), written in Rust and compiling straight to x86-64 ([book](https://seto-docs-e56287.gitlab.io/))
+- 🧠 **Machine learning:** [transformers, LoRA and RL](https://github.com/xi6th/ML) that run without a GPU
+- 🏢 **Business software:** ERPNext apps, payroll and procurement approvals
+- 🏥 **Health tech:** [MediPulse.ai](https://github.com/xi6th/healthcare-ehr), a front-end prototype for health records
 
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
