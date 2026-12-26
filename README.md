@@ -1,19 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <img src="assets/profile-light.svg" alt="Douglas Ejiroghene Dominic: Software and Infrastructure Engineer, Engineering Lead. Focus: cloud security, identity and access control, applied ML. Research: adaptive cloud security." width="100%">
-</picture>
+# Douglas Ejiroghene Dominic
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/douglas-ejiroghene-4979a5150"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:edominicdouglas@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+Software and infrastructure engineer in Abuja, Nigeria.
 
-<br />
+I build secure systems and the infrastructure they run on, from identity and access control to Linux tooling and self-hosted AI. I studied Computer Science at Imo State University, and my research interest is adaptive cloud security.
 
-<p align="center">
-  I build secure systems and the infrastructure they run on, from identity and access control to Linux tooling and self-hosted AI.<br />
-  BSc Computer Science, Imo State University. Research interest: <strong>adaptive cloud security</strong>.
-</p>
+[LinkedIn](https://www.linkedin.com/in/douglas-ejiroghene-4979a5150) · [Email](mailto:edominicdouglas@gmail.com)
 
 ## Research
 
@@ -35,6 +26,5 @@
 
 ## Toolbox
 
-**Build** &nbsp;Python · TypeScript · Dart · Rust · FastAPI · Django · Flutter · PyTorch
-
-**Secure and run** &nbsp;OAuth 2.0 · OpenID Connect · RBAC · AWS · Docker · Kubernetes · Terraform · Linux hardening
+- Build: Python · TypeScript · Dart · Rust · FastAPI · Django · Flutter · PyTorch
+- Secure and run: OAuth 2.0 · OpenID Connect · RBAC · AWS · Docker · Kubernetes · Terraform · Linux hardening
