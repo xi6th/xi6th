@@ -5,12 +5,6 @@
 
 I build backends, infrastructure and Linux tools, usually somewhere security matters.
 
-- 🔭 Currently building **Seto** and **Sysdeck**
-- 🌱 Exploring access control that adapts to risk without flipping back and forth
-- 👥 I facilitate Google Cloud Associate Engineer training with GDG Warri
-- 💬 Ask me about OAuth and OpenID Connect, Linux hardening or Docker
-- 📫 Reach me by [email](mailto:edominicdouglas@gmail.com)
-
 <h3 align="center"><img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" alt="Cat"> Tools I use</h3>
 
 <p align="center">
@@ -56,14 +50,10 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
   </picture>
 </p>
 
-### What I work on
-
-- 🔐 **Security and identity:** OpenID Connect provider with PKCE and key rotation, role-based access, Linux hardening
-- ☁️ **Cloud and infrastructure:** AWS, DigitalOcean, Docker, Terraform and Ansible
-- 🐧 **Linux tools:** [sysdeck](https://github.com/xi6th/sysdeck), [container-monitor](https://github.com/xi6th/container-monitor) and [resource-monitor](https://github.com/xi6th/resource-monitor)
-- ⚙️ **Programming languages:** [seto](https://github.com/xi6th/seto-lang), written in Rust and compiling straight to x86-64 ([book](https://seto-docs-e56287.gitlab.io/))
-- 🧠 **Machine learning:** [transformers, LoRA and RL](https://github.com/xi6th/ML) that run without a GPU
-- 🏢 **Business software:** ERPNext apps, payroll and procurement approvals
-- 🏥 **Health tech:** [MediPulse.ai](https://github.com/xi6th/healthcare-ehr), a front-end prototype for health records
+- 🔭 Currently building [Seto](https://github.com/xi6th/seto-lang) and [Sysdeck](https://github.com/xi6th/sysdeck)
+- 🌱 Exploring access control that adapts to risk without flipping back and forth
+- 👥 I facilitate Google Cloud Associate Engineer training with GDG Warri
+- 💬 Ask me about OAuth and OpenID Connect, Linux hardening or Docker
+- 📫 Reach me by [email](mailto:edominicdouglas@gmail.com)
 
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
