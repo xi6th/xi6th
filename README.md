@@ -60,6 +60,50 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
 - 🏢 **Business software:** ERPNext apps, payroll and procurement approvals
 - 🏥 **Health tech:** [MediPulse.ai](https://github.com/xi6th/healthcare-ehr), a front-end prototype for health records
 
+### Access control, as I'm designing it
+
+A proposed design: hard rules can only deny, and the previous decision is remembered so access does not flip back and forth when risk scores wobble.
+
+```mermaid
+flowchart LR
+    R([Request]) --> G{"Token, tenant<br/>and hard denies"}
+    G -- pass --> M{"Scope, roles, relationships,<br/>attributes, separation of duties"}
+    G -- fail --> D[Deny]
+    M -- fail --> D
+    M -- pass --> H{"Context risk<br/>+ previous decision"}
+    H --> A[Allow]
+    H --> S[Step-up auth]
+    H --> RO[Read only]
+    H --> D
+```
+
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
+
+### Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xi6th&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xi6th&theme=github" alt="Contributions over the last year" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xi6th&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xi6th&theme=github" alt="GitHub statistics" width="42%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=xi6th&theme=github-dark-blue">
+    <img src="https://streak-stats.demolab.com/?user=xi6th" alt="Contribution streak" width="55%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xi6th/xi6th/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/xi6th/xi6th/output/snake.svg" alt="Snake eating my contribution squares" width="100%">
+  </picture>
+</p>
 
 📫 [Email me](mailto:edominicdouglas@gmail.com)
