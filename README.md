@@ -106,4 +106,4 @@ I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42
   </picture>
 </p>
 
-📫 [Email me](mailto:edominicdouglas@gmail.com)
+📫 [Email me](mailto:edominicdouglas@gmail.com) · 📄 [My CV](assets/Douglas_Ejiroghene_CV.pdf)
