@@ -20,7 +20,7 @@ I build backends, infrastructure and Linux tools, usually somewhere security mat
 
 I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42) in a University of Neuchâtel toolbox.
 
-### Tools I use
+<h3 align="center"><img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" alt="Cat"> Tools I use</h3>
 
 <p align="center">
   <kbd>
@@ -52,6 +52,10 @@ I also [fixed NumPy 2 support](https://github.com/UniNE-CHYN/mps_toolbox/pull/42
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
     <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis">
   </kbd>
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="50" alt="Bird">
 </p>
 
 <p align="center">
