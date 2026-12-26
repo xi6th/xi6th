@@ -1,15 +1,14 @@
-<h1 align="center">Douglas Ejiroghene Dominic</h1>
-
-<p align="center">
-  <strong>Software &amp; Infrastructure Engineer · Engineering Lead</strong><br />
-  Cloud security, identity and access control, and applied machine learning<br />
-  Abuja, Nigeria
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Douglas Ejiroghene Dominic: Software and Infrastructure Engineer, Engineering Lead. Cloud security, identity and access control, applied machine learning." width="100%">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/douglas-ejiroghene-4979a5150"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:edominicdouglas@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+**Now:** building [Seto](https://github.com/xi6th/seto-lang) and [Sysdeck](https://github.com/xi6th/sysdeck) · based in Abuja, Nigeria
 
 ---
 
@@ -26,6 +25,14 @@ A Flutter desktop app for watching a machine and managing Docker, with read-only
 
 ### [Seto](https://github.com/xi6th/seto-lang): a programming language written in Rust
 Statically typed and compiled straight to x86-64, with no VM and no garbage collector. Includes [a book](https://seto-docs-e56287.gitlab.io/) covering the language.
+
+```python
+def greet(name: str, punctuation: str = "!") -> str:
+    return "Hello, " + name + punctuation
+
+print(greet("Ada"))
+print(greet(punctuation="?", name="Grace"))
+```
 
 ### [ML](https://github.com/xi6th/ML): language models and reinforcement learning on a CPU
 A GPT-style decoder in PyTorch and JAX, LoRA fine-tuning, GRPO, Q-learning, DQN and PPO, and tool calling for a small local model.
