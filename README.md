@@ -8,41 +8,28 @@
   <a href="mailto:edominicdouglas@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-**Now:** building [Seto](https://github.com/xi6th/seto-lang) and [Sysdeck](https://github.com/xi6th/sysdeck) · based in Abuja, Nigeria
+<br />
 
----
+<p align="center">
+  I build secure systems and the infrastructure they run on, from identity and access control to Linux tooling and self-hosted AI.<br />
+  BSc Computer Science, Imo State University. Research interest: <strong>adaptive cloud security</strong>.
+</p>
 
-I build secure systems and the infrastructure they run on: authentication and authorisation, business applications, Linux tooling and self-hosted AI. I hold a BSc in Computer Science from Imo State University.
+## Featured work
 
-My research interest is **adaptive cloud security**: combining access control, machine learning-based threat detection and automated incident response so that distributed systems stay both protected and available.
+<a href="https://github.com/xi6th/sysdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sysdeck-dark.svg"><img src="assets/cards/sysdeck-light.svg" alt="Sysdeck: a Flutter desktop app to watch a Linux machine and manage Docker, with read-only security checks" width="100%"></picture></a>
 
-## Featured projects
+<a href="https://github.com/xi6th/seto-lang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/seto-dark.svg"><img src="assets/cards/seto-light.svg" alt="Seto: a statically typed programming language written in Rust that compiles straight to x86-64" width="100%"></picture></a>
 
-### [Sysdeck](https://github.com/xi6th/sysdeck): Linux system monitor and Docker client
-A Flutter desktop app for watching a machine and managing Docker, with read-only checks for firewalls, Secure Boot, kernel settings, AppArmor and SELinux.
+<p align="right"><a href="https://seto-docs-e56287.gitlab.io/">Read the Seto book →</a></p>
 
-<a href="https://github.com/xi6th/sysdeck"><img src="https://raw.githubusercontent.com/xi6th/sysdeck/HEAD/docs/screenshots/dashboard-dark.png" alt="Sysdeck dashboard in the dark theme" width="760" /></a>
+<a href="https://github.com/xi6th/ML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ml-dark.svg"><img src="assets/cards/ml-light.svg" alt="Machine learning: language models and reinforcement learning on a CPU, with PyTorch, JAX, LoRA and GRPO" width="100%"></picture></a>
 
-### [Seto](https://github.com/xi6th/seto-lang): a programming language written in Rust
-Statically typed and compiled straight to x86-64, with no VM and no garbage collector. Includes [a book](https://seto-docs-e56287.gitlab.io/) covering the language.
-
-```python
-def greet(name: str, punctuation: str = "!") -> str:
-    return "Hello, " + name + punctuation
-
-print(greet("Ada"))
-print(greet(punctuation="?", name="Grace"))
-```
-
-### [ML](https://github.com/xi6th/ML): language models and reinforcement learning on a CPU
-A GPT-style decoder in PyTorch and JAX, LoRA fine-tuning, GRPO, Q-learning, DQN and PPO, and tool calling for a small local model.
-
-### More
-| Project | What it is |
-|---|---|
-| [MediPulse.ai](https://github.com/xi6th/healthcare-ehr) | Front-end prototype of an electronic health records system (Next.js, TypeScript) |
-| [Container Monitor](https://github.com/xi6th/container-monitor) | GNOME Shell extension to monitor and control Docker and Podman containers |
-| [Resource Monitor](https://github.com/xi6th/resource-monitor) | GNOME Shell extension for CPU, memory, network, disk and temperature |
+<p align="center">
+  <a href="https://github.com/xi6th/healthcare-ehr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/medipulse-dark.svg"><img src="assets/cards/medipulse-light.svg" alt="MediPulse.ai: front-end prototype of an electronic health records system" width="32.5%"></picture></a>
+  <a href="https://github.com/xi6th/container-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/containers-dark.svg"><img src="assets/cards/containers-light.svg" alt="Container Monitor: GNOME extension to control Docker and Podman containers" width="32.5%"></picture></a>
+  <a href="https://github.com/xi6th/resource-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/resources-dark.svg"><img src="assets/cards/resources-light.svg" alt="Resource Monitor: GNOME extension for CPU, memory, network, disk and temperature" width="32.5%"></picture></a>
+</p>
 
 ## Open source
 
