@@ -1,132 +1,63 @@
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=22&pause=1000&color=14B8A6&center=true&vCenter=true&width=980&lines=Hey%2C+I%27M+Douglas+Ejiroghene+Dominic;Bonjour%2C+je+suis+Douglas+Ejiroghene+Dominic;Hola%2C+soy+Douglas+Ejiroghene+Dominic;Sannu%2C+ni+Douglas+Ejiroghene+Dominic+ne;Moro%2C+Douglas+Ejiroghene+Dominic;Marhaba%2C+ana+Douglas+Ejiroghene+Dominic;Shlama%2C+ana+Douglas+Ejiroghene+Dominic;Hallo%2C+ich+bin+Douglas+Ejiroghene+Dominic;Ciao%2C+sono+Douglas+Ejiroghene+Dominic;Ol%C3%A1%2C+eu+sou+Douglas+Ejiroghene+Dominic;Habari%2C+mimi+ni+Douglas+Ejiroghene+Dominic;Ndewo%2C+ab%C3%A0m+Douglas+Ejiroghene+Dominic"
-    alt="Animated greetings."
-  />
+<h1 align="center">Douglas Ejiroghene Dominic</h1>
 
-
-
-  <img
-    src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"
-    width="120"
-    alt="Coding at home."
-  />
-
-  <p>
-    <a href="https://www.linkedin.com/in/douglas-ejiroghene-4979a5150">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:edominicdouglas@gmail.com">
-      <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/xi6th">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-
-</div>
-
-<br />
-
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=920&lines=Engineering+Lead+%7C+Geology+%26+Computational+Systems;Building+secure+cloud-native+platforms;Automating+infrastructure+and+delivery;Shipping+research-driven+tools;Turning+data+into+actionable+systems"
-    alt="Typing role"
-  />
-</div>
- 
-</div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="Java" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" title="React" alt="React" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" title="Spring" alt="Spring" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="36" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="50" height="36" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="36" height="36" />
-</div>
-
-## Skills
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <strong>Geology & Geoscience</strong><br /><br />
-      <img src="https://img.shields.io/badge/Geology-2f855a?style=flat-square" alt="Geology" />
-      <img src="https://img.shields.io/badge/ArcGIS-1f2937?style=flat-square" alt="ArcGIS" />
-      <img src="https://img.shields.io/badge/Petrel-334155?style=flat-square" alt="Petrel" />
-      <img src="https://img.shields.io/badge/Spatial%20Analysis-475569?style=flat-square" alt="Spatial Analysis" />
-      <img src="https://img.shields.io/badge/Geochemical%20Analysis-0f766e?style=flat-square" alt="Geochemical Analysis" />
-    </td>
-    <td valign="top" width="34%">
-      <strong>Computational & Technical</strong><br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-      <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/CI%2FCD-111827?style=flat-square" alt="CI/CD" />
-      <img src="https://img.shields.io/badge/Observability-0f766e?style=flat-square" alt="Observability" />
-    </td>
-    <td valign="top" width="33%">
-      <strong>Leadership & Professional</strong><br /><br />
-      <img src="https://img.shields.io/badge/Strategic%20Thinking-0f172a?style=flat-square" alt="Strategic Thinking" />
-      <img src="https://img.shields.io/badge/Team%20Leadership-1e293b?style=flat-square" alt="Team Leadership" />
-      <img src="https://img.shields.io/badge/Stakeholder%20Management-334155?style=flat-square" alt="Stakeholder Management" />
-      <img src="https://img.shields.io/badge/Root%20Cause%20Analysis-475569?style=flat-square" alt="Root Cause Analysis" />
-      <img src="https://img.shields.io/badge/Documentation-0f766e?style=flat-square" alt="Documentation" />
-      <img src="https://img.shields.io/badge/Communication-0369a1?style=flat-square" alt="Communication" />
-    </td>
-  </tr>
-</table>
-
-## Research Experience
-
-
-### Electronic Health Record (EHR) System for Patient Data Management and Real-Time Monitoring
-_Applied Systems Research - Ongoing_
-
-- 🏥 Designed a secure EHR system for clinical data management.
-- ⚡ Integrated real-time processing and validation for healthcare workflows.
-- 📄 Prepared as a technical research submission.
-
-### Machine Learning-Based Detection and Classification of Cardiac Arrest Types Using Clinical Signal Data
-_Applied Machine Learning Research - Ongoing_
-
-- 🤖 Literature review and preprocessing on clinical signal datasets.
-- 🔍 Applied ML techniques for detection and classification.
-- 📝 Research material prepared and submitted for academic consideration.
-  
-### Geochemical Analysis of Akparavuni, Cross River State, Nigeria
-_Independent Academic Research - 2019_
-
-- 🧪 Geochemical sampling, laboratory analysis, and mineralogical interpretation.
-- 📍 Analytical assessment of geochemical signatures and spatial variation.
-- 📝 Research material prepared and submitted for academic evaluation.
-
-## Professional Memberships
-
-<p>
-  <img src="https://img.shields.io/badge/SPE-1f2937?style=flat-square" alt="SPE" />
-  <img src="https://img.shields.io/badge/GDG%20Warri-4285F4?style=flat-square&logo=google&logoColor=white" alt="GDG Warri" />
-  <img src="https://img.shields.io/badge/Data%20Science%20Nigeria-0f766e?style=flat-square" alt="Data Science Nigeria" />
+<p align="center">
+  <strong>Software &amp; Infrastructure Engineer · Engineering Lead</strong><br />
+  Cloud security, identity and access control, and applied machine learning<br />
+  Abuja, Nigeria
 </p>
 
-## Languages
-
-<p>
-  <img src="https://img.shields.io/badge/English-Native-111827?style=flat-square" alt="English" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/douglas-ejiroghene-4979a5150"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:edominicdouglas@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## GitHub Stats
+---
 
-<div align="center">
-  <strong>GitHub streak stats</strong><br /><br />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=xi6th&theme=nightowl"
-    alt="GitHub streak stats"
-  />
-</div>
+I build secure systems and the infrastructure they run on: authentication and authorisation, business applications, Linux tooling and self-hosted AI. I hold a BSc in Computer Science from Imo State University.
+
+My research interest is **adaptive cloud security**: combining access control, machine learning-based threat detection and automated incident response so that distributed systems stay both protected and available.
+
+## Featured projects
+
+### [Sysdeck](https://github.com/xi6th/sysdeck): Linux system monitor and Docker client
+A Flutter desktop app for watching a machine and managing Docker, with read-only checks for firewalls, Secure Boot, kernel settings, AppArmor and SELinux.
+
+<a href="https://github.com/xi6th/sysdeck"><img src="https://raw.githubusercontent.com/xi6th/sysdeck/HEAD/docs/screenshots/dashboard-dark.png" alt="Sysdeck dashboard in the dark theme" width="760" /></a>
+
+### [Seto](https://github.com/xi6th/seto-lang): a programming language written in Rust
+Statically typed and compiled straight to x86-64, with no VM and no garbage collector. Includes [a book](https://seto-docs-e56287.gitlab.io/) covering the language.
+
+### [ML](https://github.com/xi6th/ML): language models and reinforcement learning on a CPU
+A GPT-style decoder in PyTorch and JAX, LoRA fine-tuning, GRPO, Q-learning, DQN and PPO, and tool calling for a small local model.
+
+### More
+| Project | What it is |
+|---|---|
+| [MediPulse.ai](https://github.com/xi6th/healthcare-ehr) | Front-end prototype of an electronic health records system (Next.js, TypeScript) |
+| [Container Monitor](https://github.com/xi6th/container-monitor) | GNOME Shell extension to monitor and control Docker and Podman containers |
+| [Resource Monitor](https://github.com/xi6th/resource-monitor) | GNOME Shell extension for CPU, memory, network, disk and temperature |
+
+## Open source
+
+- **University of Neuchâtel, `mps_toolbox`:** fixed NumPy 2.0 compatibility ([merged pull request #42](https://github.com/UniNE-CHYN/mps_toolbox/pull/42)).
+
+## Research
+
+- **Intelligent Adaptive Access Control:** a proposed multi-tenant authorisation design combining role, attribute, relationship and context rules.
+- **Cardiac arrest classification:** machine learning on clinical signal data (ongoing).
+- **Final-year project:** weighted k-nearest neighbours for real-time file transfer classification in wireless networks.
+
+## Toolbox
+
+**Languages** &nbsp;Python · TypeScript · Dart · Rust · Bash
+
+**Frameworks** &nbsp;FastAPI · Django · Frappe/ERPNext · Flutter · Next.js · PyTorch
+
+**Security** &nbsp;OAuth 2.0 · OpenID Connect · RBAC · MFA · IAM · WAF · Linux hardening
+
+**Infrastructure** &nbsp;AWS · DigitalOcean · Docker · Kubernetes · Terraform · Ansible · PostgreSQL · Redis · CI/CD
+
+## Community
+
+- Technical member and facilitator, Google Developer Groups Warri (Associate Cloud Engineer training)
+- AI+ member, Data Science Nigeria
